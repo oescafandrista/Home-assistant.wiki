@@ -7,7 +7,7 @@ Deadline: eternity
 Status: in progress
 
 
-![Diagran](c:\temp\home_assistant.jpeg)
+![Diagram](c:\temp\home_assistant.jpeg)
 
 Main features:
 
