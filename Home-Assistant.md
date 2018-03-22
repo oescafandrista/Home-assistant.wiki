@@ -13,17 +13,17 @@ Main features:
 
 Automation
 
-lights
-tvs
-setbox
-fan
-air conditioner
-alarms
-door
-windows
-siren
-roof
-Monitoring
+* lights
+* tvs
+* setbox
+* fan
+* air conditioner
+* alarms
+* door
+* windows
+* siren
+* roof
+* Monitoring
 
 weather
 temperature
