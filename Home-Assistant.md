@@ -7,6 +7,11 @@ Deadline: eternity
 Status: in progress
 
 
+Components:
+ 
+Broadlink RM Pro 
+
+
 ![Diagram](c:\temp\home_assistant.jpeg)
 
 Main features:
