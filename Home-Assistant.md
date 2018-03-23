@@ -13,8 +13,8 @@ Status: in progress
  
 Broadlink RM Pro 
 
+![Diagram](c:\temp\Home_assistant.jpeg)
 
-![Diagram](c:\temp\home_assistant.jpeg)
 
 Main features:
 
